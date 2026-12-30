@@ -11,4 +11,4 @@ UK-based Governance, Risk & Compliance practitioner focused on **UK GDPR**, and 
 - **Frameworks:** UK GDPR · Data Protection Act 2018 · ISO/IEC 27001:2022 · NCSC CAF
 
 **Live Portfolio:** [View my GRC & TPRM Portfolio →](https://Connor-Murray-Grc.github.io/grc-portfolio/)  
-**Connect:** [LinkedIn](Placeholder) · [Credly](https://www.credly.com/users/Placeholder)
+**Connect:** [LinkedIn](Placeholder) · [Credly](https://www.credly.com/users/Placeholder).
